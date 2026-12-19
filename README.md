@@ -22,7 +22,7 @@ I'm Satyam Jat, an MCA student at MNNIT Allahabad (Class of 2028), focused on Ja
 **Languages**
 
 ![Languages](https://skillicons.dev/icons?i=java,js,html,css&theme=dark)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
+
 
 **Frontend**
 
@@ -39,7 +39,7 @@ I'm Satyam Jat, an MCA student at MNNIT Allahabad (Class of 2028), focused on Ja
 **Developer tools**
 
 ![Developer tools](https://skillicons.dev/icons?i=git,github,postman&theme=dark)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+
 
 ## 🚀 Featured repositories
 
