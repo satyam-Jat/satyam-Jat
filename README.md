@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Satyam Jat — Java Full Stack Developer" width="100%" />
+  <img src="./banner.gif" alt="Satyam Jat — Java Full Stack Developer · Java, Spring Boot, React and MySQL · JAT in green pixels" width="100%" />
 </p>
 
 <p align="center">
